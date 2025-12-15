@@ -1,0 +1,14 @@
+version: "2"
+authtoken: YOUR_NGROK_AUTH_TOKEN
+
+tunnels:
+  backend:
+    proto: http
+    addr: 8000
+    domain: api-cco.ngrok.app
+
+  frontend:
+    proto: http
+    addr: 3000
+    domain: web.api-cco.ngrok.app
+
